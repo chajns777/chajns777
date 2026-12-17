@@ -1,6 +1,15 @@
+<pre>
 $ cat profile.txt
 
-My name is Chajns.
+Hi there, I am Chajns 👋
 
-Currently working on my fuckass Nova project. please some1 collab w me. Im also learning rust. help me please.
-Im looking for help with literally everything in my life. How do you reach me? my email… its in my profile. theres no way ur this stupid…
+- I love programming in my free time, and mostly code in Rust and Python
+- I am also learning vbs these days
+
+The following projects are my current focus:
+
+- <a href="https://github.com/chajns777/Nova">AI Companion</a>
+- <a href="https://github.com/chajns777/rgrep">grep built in rust</a>
+- <a href="https://github.com/chajns777/convenient-control-panel">im not entirely sure…</a>
+
+</pre>
